@@ -16,6 +16,17 @@ trail.txt*
 *.inf.1
 creobuild.local.json
 
+# Prevent accidental check-in of local/private CAD binaries or audit outputs
+*.prt.*
+*.asm.*
+*.drw.*
+!showcase/**
+
+# Re-assert build/cache excludes at the bottom so negation rules never expose *.pyc
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
 # Keep showcase preview models & images tracked
 !showcase/
 !showcase/**

@@ -11,7 +11,8 @@ description: >-
   Use when creating or modifying Creo 3D parts/assemblies automatically, debugging ProSection /
   ElementTree / Asmcomp / Mechanism errors, or setting up Pro/TOOLKIT + MSVC toolchains.
   For GB/T 2D drawings use creo-engineering-drawing; for desktop UI automation & FFmpeg
-  recording use creo-ui-demo-recording.
+  recording use creo-ui-demo-recording; for audit-trail sanitization & timeline rebuilds use
+  creo-history-sanitization.
 ---
 
 # Creo Parametric C++17 Pro/TOOLKIT Automated Modeling Guide
@@ -114,6 +115,7 @@ Every generated `.prt` / `.asm` must look as if authored by an experienced mecha
 - **Dedicated Sub-Skills Routing**:
   - **2D GB/T Engineering Drawings (`.drw.1` / `.pdf` / `.dwg`)**: see [creo-engineering-drawing](../creo-engineering-drawing/SKILL.md).
   - **Desktop UI Mechanism Demos & Segmented Recording**: see [creo-ui-demo-recording](../creo-ui-demo-recording/SKILL.md).
+  - **Audit-Trail History Sanitization & Multi-Save Timelines (`.prt.*` / `.asm.*`)**: see [creo-history-sanitization](../creo-history-sanitization/SKILL.md).
 
 ---
 

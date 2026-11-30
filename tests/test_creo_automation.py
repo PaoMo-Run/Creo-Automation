@@ -374,7 +374,12 @@ class TestHumanUiAndStageHelpers(unittest.TestCase):
             names = sorted(p.name for p in installed)
             self.assertEqual(
                 names,
-                ["creo-engineering-drawing", "creo-parametric-automation", "creo-ui-demo-recording"],
+                [
+                    "creo-engineering-drawing",
+                    "creo-history-sanitization",
+                    "creo-parametric-automation",
+                    "creo-ui-demo-recording",
+                ],
             )
             for p in installed:
                 self.assertTrue((p / "SKILL.md").is_file())
